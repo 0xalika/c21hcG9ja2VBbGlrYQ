@@ -12,73 +12,80 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Alika =====
-[1]Alika       |09:35:14 | 30-11-2026| login OK @alikavelerie | score=3700 rank=2072
-[1]Alika       |09:35:14 | 30-11-2026| serverTime=2026-11-30T09:35:14.000Z local=2026-11-30T09:35:14.294Z
+[1]Alika       |17:08:58 | 01-12-2026| login OK @alikavelerie | score=3760 rank=2100
+[1]Alika       |17:08:58 | 01-12-2026| serverTime=2026-12-01T17:08:57.000Z local=2026-12-01T17:08:58.299Z
 --> [1]Alika menjalankan: Claim Daily
-[1]Alika       |09:35:15 | 30-11-2026| daily: OK +10 poin score=3710
---> [1]Alika menjalankan: Auto All Tasks (11 pending)
-[1]Alika       |09:35:17 | 30-11-2026| [1/11] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/alikavelerie/status/2127335100066326247
-[1]Alika       |09:35:17 | 30-11-2026| delay 10s...
-[1]Alika       |09:35:29 | 30-11-2026| [2/11] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/alikavelerie/status/2127335241659152252
-[1]Alika       |09:35:29 | 30-11-2026| delay 10s...
-[1]Alika       |09:35:41 | 30-11-2026| [3/11] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/alikavelerie/status/2127335241194759395
-[1]Alika       |09:35:41 | 30-11-2026| delay 10s...
-[1]Alika       |09:35:56 | 30-11-2026| [4/11] 435444af (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335413222540604
-[1]Alika       |09:35:56 | 30-11-2026| delay 10s...
-[1]Alika       |09:36:07 | 30-11-2026| [5/11] b894c6c0 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335398861533273
-[1]Alika       |09:36:07 | 30-11-2026| delay 10s...
-[1]Alika       |09:36:18 | 30-11-2026| [6/11] a77eaf84 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335394046899730
-[1]Alika       |09:36:18 | 30-11-2026| delay 10s...
-[1]Alika       |09:36:30 | 30-11-2026| [7/11] 2331b263 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335627696315329
-[1]Alika       |09:36:30 | 30-11-2026| delay 10s...
-[1]Alika       |09:36:42 | 30-11-2026| [8/11] 1a6f7aeb (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335667321254426
-[1]Alika       |09:36:42 | 30-11-2026| delay 10s...
-[1]Alika       |09:36:55 | 30-11-2026| [9/11] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/alikavelerie/status/2127335430342128897
-[1]Alika       |09:36:55 | 30-11-2026| delay 10s...
-[1]Alika       |09:37:06 | 30-11-2026| [10/11] cf66ed7b (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335474365664621
-[1]Alika       |09:37:06 | 30-11-2026| delay 10s...
-[1]Alika       |09:37:19 | 30-11-2026| [11/11] 9e2b4046 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/alikavelerie/status/2127335584279058457
-[1]Alika       |09:37:19 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Alika       |09:37:21 | 30-11-2026| [1/1] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127268758955950 | proof=https://x.com/alikavelerie/status/2127335559576199744
+[1]Alika       |17:09:00 | 01-12-2026| daily: OK +10 poin score=3770
+--> [1]Alika menjalankan: Auto All Tasks (13 pending)
+[1]Alika       |17:09:01 | 01-12-2026| [1/13] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127811952709946962
+[1]Alika       |17:09:01 | 01-12-2026| delay 10s...
+[1]Alika       |17:09:16 | 01-12-2026| [2/13] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127811761754545218
+[1]Alika       |17:09:16 | 01-12-2026| delay 10s...
+[1]Alika       |17:09:27 | 01-12-2026| [3/13] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127811909740948556
+[1]Alika       |17:09:27 | 01-12-2026| delay 10s...
+[1]Alika       |17:09:39 | 01-12-2026| [4/13] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812013444717882
+[1]Alika       |17:09:39 | 01-12-2026| delay 10s...
+[1]Alika       |17:09:51 | 01-12-2026| [5/13] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812144170768897
+[1]Alika       |17:09:51 | 01-12-2026| delay 10s...
+[1]Alika       |17:10:03 | 01-12-2026| [6/13] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812117941573701
+[1]Alika       |17:10:03 | 01-12-2026| delay 10s...
+[1]Alika       |17:10:14 | 01-12-2026| [7/13] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812229707347872
+[1]Alika       |17:10:14 | 01-12-2026| delay 10s...
+[1]Alika       |17:10:26 | 01-12-2026| [8/13] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812256959705605
+[1]Alika       |17:10:26 | 01-12-2026| delay 10s...
+[1]Alika       |17:10:38 | 01-12-2026| [9/13] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812301786043271
+[1]Alika       |17:10:38 | 01-12-2026| delay 10s...
+[1]Alika       |17:10:50 | 01-12-2026| [10/13] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812266789016658
+[1]Alika       |17:10:50 | 01-12-2026| delay 10s...
+[1]Alika       |17:11:01 | 01-12-2026| [11/13] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812417074405805
+[1]Alika       |17:11:01 | 01-12-2026| delay 10s...
+[1]Alika       |17:11:13 | 01-12-2026| [12/13] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812315730311967
+[1]Alika       |17:11:13 | 01-12-2026| delay 10s...
+[1]Alika       |17:11:25 | 01-12-2026| [13/13] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/alikavelerie/status/2127812440455492674
+[1]Alika       |17:11:25 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Alika       |17:11:26 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/alikavelerie/status/2127812267683182716
 --> [1]Alika menjalankan: Watch Anime
-[1]Alika       |09:37:23 | 30-11-2026| watch: semua video sudah completed
+[1]Alika       |17:11:27 | 01-12-2026| watch: semua video sudah completed
 --> [1]Alika menjalankan: Read Article
-[1]Alika       |09:37:24 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Alika       |09:37:28 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Alika       |17:11:27 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Alika       |17:11:28 | 01-12-2026| mint eligibility: {"userId":"1715904022673268736","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Alika       |17:11:28 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Alika menjalankan: Quiz Anime
-[1]Alika       |09:37:29 | 30-11-2026| quiz ERROR: quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Alika menjalankan: Music Missions (realtime, bisa lama!)
-[1]Alika       |09:37:30 | 30-11-2026| music ERROR: music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-[1]Alika       |09:37:31 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Alika       |09:37:31 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Alika       |09:37:31 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Alika       |17:11:30 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Alika       |17:11:30 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Alika       |17:11:30 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Alika       |17:11:30 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Alika menjalankan: Claim Missions
-[1]Alika       |09:37:31 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Alika       |09:37:31 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Alika       |09:37:31 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Alika       |17:11:31 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Alika       |17:11:31 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Alika       |17:11:31 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Alika menjalankan: Check Eligibility
 
 --- eligibility [1]Alika ---
-  @alikavelerie | score=3700 rank=2072
-  tasks    [########------------] 7/18
+  @alikavelerie | score=3760 rank=2100
+  tasks    [########------------] 9/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel: ERROR news-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  artikel  [####################] 35/35
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Alika menjalankan: Read Manga
-[1]Alika       |09:37:35 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Alika       |17:11:34 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Alika menjalankan: Get Gift
-[1]Alika       |09:37:37 | 30-11-2026| gift ERROR: gifts http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Alika       |17:11:36 | 01-12-2026| gift: 3/12 belum diterima
+[1]Alika       |17:11:37 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alika       |17:11:40 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alika       |17:11:42 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Alika menjalankan: Setup Profile
-[1]Alika       |09:37:38 | 30-11-2026| profile: bio="https://x.com/alikavelerie" fav=yuki rewardAt=1791686710
-[1]Alika       |09:37:38 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Alika       |17:11:45 | 01-12-2026| profile: bio="https://x.com/alikavelerie" fav=yuki rewardAt=1791686710
+[1]Alika       |17:11:45 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Alika menjalankan: Bind Wallet
-[1]Alika       |09:37:39 | 30-11-2026| wallet: sudah terikat 3RbKXHPoBX... (solana)
+[1]Alika       |17:11:46 | 01-12-2026| wallet: sudah terikat 3RbKXHPoBX... (solana)
 
 == RINGKASAN ==
-- Alika: daily=claimed | tasks OK 5/12 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/0 diterima | profile - | wallet bound | mint req=false open=false
+- Alika: daily=claimed | tasks OK 14/14 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
