@@ -12,39 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Alika =====
-[1]Alika       |12:10:33 | 01-01-2027| login OK @alikavelerie | score=5240 rank=768
-[1]Alika       |12:10:33 | 01-01-2027| serverTime=2027-01-01T12:10:33.000Z local=2027-01-01T12:10:33.528Z
+[1]Alika       |11:05:44 | 02-01-2027| login OK @alikavelerie | score=5280 rank=753
+[1]Alika       |11:05:44 | 02-01-2027| serverTime=2027-01-02T11:05:44.000Z local=2027-01-02T11:05:44.377Z
 --> [1]Alika menjalankan: Claim Daily
-[1]Alika       |12:10:35 | 01-01-2027| daily: OK +10 poin score=5250
---> [1]Alika menjalankan: Auto All Tasks (3 pending)
-[1]Alika       |12:10:36 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/alikavelerie/status/2138970594560664515
-[1]Alika       |12:10:36 | 01-01-2027| delay 10s...
-[1]Alika       |12:10:48 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/alikavelerie/status/2138970848769185942
-[1]Alika       |12:10:48 | 01-01-2027| delay 10s...
-[1]Alika       |12:10:59 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/alikavelerie/status/2138970943743915790
-[1]Alika       |12:10:59 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Alika       |12:11:01 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/alikavelerie/status/2138970921012335896
+[1]Alika       |11:05:45 | 02-01-2027| daily: OK +10 poin score=5290
+--> [1]Alika menjalankan: Auto All Tasks (5 pending)
+[1]Alika       |11:05:46 | 02-01-2027| [1/5] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alikavelerie/status/2139316598328022115
+[1]Alika       |11:05:46 | 02-01-2027| delay 10s...
+[1]Alika       |11:05:58 | 02-01-2027| [2/5] 0df2465c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alikavelerie/status/2139316959703740448
+[1]Alika       |11:05:58 | 02-01-2027| delay 10s...
+[1]Alika       |11:06:10 | 02-01-2027| [3/5] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alikavelerie/status/2139317012866367706
+[1]Alika       |11:06:10 | 02-01-2027| delay 10s...
+[1]Alika       |11:06:21 | 02-01-2027| [4/5] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alikavelerie/status/2139317082535711227
+[1]Alika       |11:06:21 | 02-01-2027| delay 10s...
+[1]Alika       |11:06:33 | 02-01-2027| [5/5] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alikavelerie/status/2139316946803719243
+[1]Alika       |11:06:33 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Alika       |11:06:34 | 02-01-2027| [1/1] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139314048231772 | proof=https://x.com/alikavelerie/status/2139317095943205510
 --> [1]Alika menjalankan: Watch Anime
-[1]Alika       |12:11:01 | 01-01-2027| watch: semua video sudah completed
+[1]Alika       |11:06:34 | 02-01-2027| watch: semua video sudah completed
 --> [1]Alika menjalankan: Read Article
-[1]Alika       |12:11:02 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Alika       |12:11:02 | 01-01-2027| mint eligibility: {"userId":"1715904022673268736","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Alika       |12:11:02 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Alika       |11:06:35 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Alika       |11:06:36 | 02-01-2027| mint eligibility: {"userId":"1715904022673268736","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Alika       |11:06:36 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Alika menjalankan: Quiz Anime
 --> [1]Alika menjalankan: Music Missions (realtime, bisa lama!)
-[1]Alika       |12:11:03 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Alika       |12:11:04 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Alika       |12:11:04 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Alika       |12:11:04 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Alika       |11:06:37 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Alika       |11:06:37 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Alika       |11:06:37 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Alika       |11:06:37 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Alika menjalankan: Claim Missions
-[1]Alika       |12:11:04 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Alika       |12:11:04 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Alika       |12:11:04 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Alika       |11:06:38 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Alika       |11:06:38 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Alika       |11:06:38 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Alika menjalankan: Check Eligibility
 
 --- eligibility [1]Alika ---
-  @alikavelerie | score=5240 rank=768
-  tasks    [###########---------] 4/7
+  @alikavelerie | score=5280 rank=753
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Alika menjalankan: Read Manga
-[1]Alika       |12:11:07 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Alika       |11:06:40 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Alika menjalankan: Get Gift
-[1]Alika       |12:11:09 | 01-01-2027| gift: 3/12 belum diterima
-[1]Alika       |12:11:09 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Alika       |12:11:12 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Alika       |12:11:14 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alika       |11:06:41 | 02-01-2027| gift: 3/12 belum diterima
+[1]Alika       |11:06:42 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alika       |11:06:44 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alika       |11:06:47 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Alika menjalankan: Setup Profile
-[1]Alika       |12:11:17 | 01-01-2027| profile: bio="https://x.com/alikavelerie" fav=yuki rewardAt=1791686710
-[1]Alika       |12:11:17 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Alika       |11:06:49 | 02-01-2027| profile: bio="https://x.com/alikavelerie" fav=yuki rewardAt=1791686710
+[1]Alika       |11:06:49 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Alika menjalankan: Bind Wallet
-[1]Alika       |12:11:18 | 01-01-2027| wallet: sudah terikat 3RbKXHPoBX... (solana)
+[1]Alika       |11:06:49 | 02-01-2027| wallet: sudah terikat 3RbKXHPoBX... (solana)
 
 == RINGKASAN ==
-- Alika: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Alika: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
